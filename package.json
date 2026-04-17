@@ -1,0 +1,17 @@
+{
+  "name": "calendly_clone",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Calendly-like scheduling app (monorepo)",
+  "scripts": {
+    "dev": "concurrently \"npm:dev:api\" \"npm:dev:web\"",
+    "dev:api": "cd apps/api && npm run dev",
+    "dev:web": "cd apps/web && npm run dev"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
